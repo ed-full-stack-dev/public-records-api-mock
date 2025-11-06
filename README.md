@@ -45,6 +45,3 @@ Overall Diagram to follow (idea)
              ┌──────────────────────────────────────┐
              │      JSON Response (API output)       │
              └──────────────────────────────────────┘
-
-
-## Info
