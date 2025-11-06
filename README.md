@@ -1,7 +1,7 @@
 # public-records-api-mock
 Express/TypeScript court-search API featuring modular fetcher + Cheerio parser, Docker setup, and ethical access controls.
 
-Overall Diagram to follow (idea)
+# Overall Diagram to follow (idea)
 
         ┌───────────────────────────────────────────────┐
         │                 Client Request                │
