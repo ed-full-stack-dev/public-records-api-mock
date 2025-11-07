@@ -2,10 +2,12 @@
 import { Request, Response, Router } from "express";
 import Controller from "../types/controller";
 import { SearchRequest, SearchResponse } from "../types/search";
+import MockDataService from "../services/mockDataService";
 
 class SearchController implements Controller {
   public path = "/api";
   public router = Router();
+  private mockDataService = new MockDataService();
   
   constructor() {
     this.initializeRoutes();
@@ -26,22 +28,7 @@ class SearchController implements Controller {
       return;
     }
     
-    // Mock response for now
-    const response: SearchResponse = {
-      query: { firstName, lastName },
-      mode: 'mock',
-      results: [
-        {
-          caseNumber: "2024-CV-12345",
-          caseType: "Civil",
-          filingDate: "2024-01-15",
-          status: "Active",
-          plaintiff: "John Doe",
-          defendant: `${firstName} ${lastName}`
-        }
-      ],
-      timestamp: new Date().toISOString()
-    };
+    const response = this.mockDataService.searchByName(firstName, lastName)
     
     res.json(response);
   };
