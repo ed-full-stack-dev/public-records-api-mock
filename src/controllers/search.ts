@@ -1,8 +1,9 @@
 import { Request, Response, Router } from "express";
 import Controller from "../types/controller";
-import { SearchRequest, SearchResponse } from "../types/search";
+import { SearchResponse } from "../types/search";
 import MockDataService from "../services/mockDataService";
-
+import { validationMiddleware } from "../middleware/validation.middleware";  // Fix: was "alidationMiddleware"
+import SearchRequestDTO from "../dto/search_request.dto";
 
 class SearchController implements Controller {
   public path = "/api";
@@ -14,21 +15,24 @@ class SearchController implements Controller {
   }
   
   private initializeRoutes(): void {
-    this.router.post("/search", this.search);
+    this.router.post(
+      "/search", 
+      validationMiddleware.validate(SearchRequestDTO),
+      this.search
+    );
   }
   
   private search = async (req: Request, res: Response): Promise<void> => {
-    const { firstName, lastName } = req.body as SearchRequest;
+    const { firstName, lastName } = req.body as SearchRequestDTO;
     
-    // Basic validation
-    if (!firstName || !lastName) {
-      res.status(400).json({ 
-        error: "firstName and lastName are required" 
-      });
-      return;
-    }
+    const results = this.mockDataService.searchByName(firstName, lastName);
     
-    const response = this.mockDataService.searchByName(firstName, lastName)
+    const response: SearchResponse = {
+      query: { firstName, lastName },
+      mode: 'mock',
+      results,
+      timestamp: new Date().toISOString()
+    };
     
     res.json(response);
   };
