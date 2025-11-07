@@ -30,7 +30,8 @@ class MockDataService {
     
     try {
       const html = fs.readFileSync(fixturePath, 'utf-8');
-      const cases = this.htmlParser.parseSearchResults(html);
+      const sourceUrl = `mock://fixtures/search_${key}.html`;
+      const cases = this.htmlParser.parseSearchResults(html, sourceUrl);
       
       // Cache the results
       this.fixturesCache.set(key, cases);
@@ -42,4 +43,5 @@ class MockDataService {
     }
   }
 }
+
 export default MockDataService;
