@@ -1,4 +1,3 @@
-// src/services/mockDataService.ts
 import { CourtCase } from '../types/search';
 import HtmlParserService from './htmlParserService';
 import * as fs from 'fs';
