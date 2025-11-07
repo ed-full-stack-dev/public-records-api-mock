@@ -1,4 +1,3 @@
-// src/controllers/search.ts
 import { Request, Response, Router } from "express";
 import Controller from "../types/controller";
 import MockDataService from "../services/mockDataService";

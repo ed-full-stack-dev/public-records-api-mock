@@ -1,4 +1,4 @@
-// src/types/search.ts
+
 export interface SearchRequest {
   firstName: string;
   lastName: string;

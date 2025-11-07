@@ -1,4 +1,3 @@
-// src/dto/court_case.dto.ts
 import { IsString, IsOptional, IsNotEmpty } from 'class-validator';
 import { Expose } from 'class-transformer';
 
