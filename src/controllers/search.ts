@@ -28,8 +28,18 @@ class SearchController implements Controller {
     
     // Get results from mock service
     const results = this.mockDataService.searchByName(firstName, lastName);
+    if (results.length === 0) {
+      res.status(404).json({
+        query: { firstName, lastName },
+        mode: 'mock',
+        results: [],
+        timestamp: new Date().toISOString(),
+        message: 'No cases found matching the search criteria'
+      });
+      return;
+    }
     
-    // Build response object
+
     const responseData = {
       query: { firstName, lastName },
       mode: 'mock' as const,
