@@ -42,5 +42,4 @@ class MockDataService {
     }
   }
 }
-
 export default MockDataService;
