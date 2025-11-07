@@ -5,7 +5,7 @@ import { validationMiddleware } from "../middleware/validation.middleware";
 import { SearchResponseDTO } from "../dto/search_response.dto";
 import { transformToDTO } from "../utils/transformResponse";
 import SearchRequestDTO from "../dto/search_request.dto";
-
+import { MODE } from '../config/env';
 class SearchController implements Controller {
   public path = "/api";
   public router = Router();
@@ -31,7 +31,7 @@ class SearchController implements Controller {
     if (results.length === 0) {
       res.status(404).json({
         query: { firstName, lastName },
-        mode: 'mock',
+        mode: MODE,
         results: [],
         timestamp: new Date().toISOString(),
         message: 'No cases found matching the search criteria'
@@ -42,7 +42,7 @@ class SearchController implements Controller {
 
     const responseData = {
       query: { firstName, lastName },
-      mode: 'mock' as const,
+      mode: MODE,
       results,
       timestamp: new Date().toISOString()
     };
