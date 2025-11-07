@@ -1,8 +1,10 @@
+// src/controllers/search.ts
 import { Request, Response, Router } from "express";
 import Controller from "../types/controller";
-import { SearchResponse } from "../types/search";
 import MockDataService from "../services/mockDataService";
-import { validationMiddleware } from "../middleware/validation.middleware";  // Fix: was "alidationMiddleware"
+import { validationMiddleware } from "../middleware/validation.middleware";
+import { SearchResponseDTO } from "../dto/search_response.dto";
+import { transformToDTO } from "../utils/transformResponse";
 import SearchRequestDTO from "../dto/search_request.dto";
 
 class SearchController implements Controller {
@@ -25,14 +27,19 @@ class SearchController implements Controller {
   private search = async (req: Request, res: Response): Promise<void> => {
     const { firstName, lastName } = req.body as SearchRequestDTO;
     
+    // Get results from mock service
     const results = this.mockDataService.searchByName(firstName, lastName);
     
-    const response: SearchResponse = {
+    // Build response object
+    const responseData = {
       query: { firstName, lastName },
-      mode: 'mock',
+      mode: 'mock' as const,
       results,
       timestamp: new Date().toISOString()
     };
+    
+    // Transform to DTO (ensures consistent structure and excludes unwanted fields)
+    const response = transformToDTO(SearchResponseDTO, responseData);
     
     res.json(response);
   };
