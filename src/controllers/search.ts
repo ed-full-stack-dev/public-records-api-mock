@@ -1,8 +1,10 @@
 import { Request, Response, Router } from "express";
 import Controller from "../types/controller";
-import { SearchRequest, SearchResponse } from "../types/search";
 import MockDataService from "../services/mockDataService";
-
+import { validationMiddleware } from "../middleware/validation.middleware";
+import { SearchResponseDTO } from "../dto/search_response.dto";
+import { transformToDTO } from "../utils/transformResponse";
+import SearchRequestDTO from "../dto/search_request.dto";
 
 class SearchController implements Controller {
   public path = "/api";
@@ -14,21 +16,29 @@ class SearchController implements Controller {
   }
   
   private initializeRoutes(): void {
-    this.router.post("/search", this.search);
+    this.router.post(
+      "/search", 
+      validationMiddleware.validate(SearchRequestDTO),
+      this.search
+    );
   }
   
   private search = async (req: Request, res: Response): Promise<void> => {
-    const { firstName, lastName } = req.body as SearchRequest;
+    const { firstName, lastName } = req.body as SearchRequestDTO;
     
-    // Basic validation
-    if (!firstName || !lastName) {
-      res.status(400).json({ 
-        error: "firstName and lastName are required" 
-      });
-      return;
-    }
+    // Get results from mock service
+    const results = this.mockDataService.searchByName(firstName, lastName);
     
-    const response = this.mockDataService.searchByName(firstName, lastName)
+    // Build response object
+    const responseData = {
+      query: { firstName, lastName },
+      mode: 'mock' as const,
+      results,
+      timestamp: new Date().toISOString()
+    };
+    
+    // Transform to DTO (ensures consistent structure and excludes unwanted fields)
+    const response = transformToDTO(SearchResponseDTO, responseData);
     
     res.json(response);
   };
