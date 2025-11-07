@@ -2,7 +2,7 @@ import express from "express";
 import { ALLOWED_ORIGINS } from "./config/env";
 import cors from "cors";
 import Controller from "./types/controller";
-import logger from "./middleware/requestLogger";
+import httpLogger from "./middleware/requestLogger";
 class App {
   public app: express.Application;
   public port: number;
@@ -27,7 +27,7 @@ class App {
     });
   }
   private initializeMiddleWare() {
-    this.app.use(logger);
+    this.app.use(httpLogger);
     this.app.use(express.json());
     this.app.use(express.urlencoded({ extended: true }));
   }
