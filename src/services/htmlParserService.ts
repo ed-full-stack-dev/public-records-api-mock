@@ -1,12 +1,44 @@
 import * as cheerio from 'cheerio';
-import { CourtCase, Party, Hearing, SourceMetadata } from '../types/search';
+import * as fs from 'fs';
+import * as path from 'path';
+import { CourtCase, Party, Hearing, Financial, SourceMetadata } from '../types/search';
 
 class HtmlParserService {
+  private mockCaseDetailsCache: Map<string, Record<string, { hearings: Hearing[], financials?: Financial }>> = new Map();
+
+  /**
+   * Load mock case details from fixtures
+   * Determines which fixture file to load based on the source URL
+   */
+  private loadMockCaseDetails(sourceUrl: string): Record<string, { hearings: Hearing[], financials?: Financial }> {
+    // Extract fixture name from source URL (e.g., "mock://fixtures/search_john_smith.html" -> "john_smith")
+    const fixtureMatch = sourceUrl.match(/search_([^.]+)\.html/);
+    const fixtureName = fixtureMatch ? fixtureMatch[1] : 'john_smith';
+    
+    // Use cache if already loaded for this specific fixture
+    if (this.mockCaseDetailsCache.has(fixtureName)) {
+      return this.mockCaseDetailsCache.get(fixtureName)!;
+    }
+
+    try {
+      const detailsPath = path.join(__dirname, `../../fixtures/${fixtureName}_case_details.json`);
+      const fileContent = fs.readFileSync(detailsPath, 'utf-8');
+      const caseDetails = JSON.parse(fileContent);
+      this.mockCaseDetailsCache.set(fixtureName, caseDetails);
+      return caseDetails;
+    } catch (error) {
+      console.warn(`Mock case details fixture not found for ${fixtureName}, using empty data`);
+      return {};
+    }
+  }
   
   public parseSearchResults(html: string, sourceUrl: string = 'mock'): CourtCase[] {
     const $ = cheerio.load(html);
     const cases: CourtCase[] = [];
     const scrapedAt = new Date().toISOString();
+    
+    // Load mock case details if we're in mock mode
+    const mockCaseDetails = sourceUrl.startsWith('mock://') ? this.loadMockCaseDetails(sourceUrl) : {};
     
     // Find all rows in the results table (skip header row)
     $('#tblPartySearchResults tbody tr').each((_, element) => {
@@ -33,6 +65,9 @@ class HtmlParserService {
           htmlSnapshot: sourceUrl === 'mock' ? 'Available in fixtures' : undefined
         };
         
+        // Get mock details for this case (if available)
+        const caseDetails = mockCaseDetails[caseNumber] || { hearings: [], financials: undefined };
+        
         const courtCase: CourtCase = {
           caseNumber,
           caseType,
@@ -40,8 +75,8 @@ class HtmlParserService {
           status,
           courtLocation: 'Santa Clara County Superior Court',
           parties,
-          hearings: [], // Would be populated from case detail page
-          financials: undefined, // Would be populated from case detail page
+          hearings: caseDetails.hearings || [],
+          financials: caseDetails.financials,
           source
         };
         
