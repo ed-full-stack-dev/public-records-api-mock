@@ -1,0 +1,1465 @@
+{
+  "25TR078707": {
+    "hearings": [
+      {
+        "dateTime": "2025-11-30T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 15",
+        "judge": "Hon. David Lee",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2025-12-30T04:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 6",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 368,
+      "fees": 116,
+      "balance": 484,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "25CV478023": {
+    "hearings": [
+      {
+        "dateTime": "2025-11-19T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 2",
+        "judge": "Hon. Christopher Brown",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 6858,
+      "fees": 150,
+      "balance": 7008,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "25CV477537": {
+    "hearings": [
+      {
+        "dateTime": "2025-11-13T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 20",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 4972,
+      "fees": 150,
+      "balance": 5122,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "C2514936": {
+    "hearings": [
+      {
+        "dateTime": "2025-10-22T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 16",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV474742": {
+    "hearings": [
+      {
+        "dateTime": "2025-10-10T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 17",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 7002,
+      "fees": 150,
+      "balance": 7152,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "C2514119": {
+    "hearings": [
+      {
+        "dateTime": "2025-10-10T03:00:00.000Z",
+        "type": "Case Management Conference",
+        "department": "Family Law Department",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Financial Disclosures Ordered"
+      },
+      {
+        "dateTime": "2026-01-08T04:00:00.000Z",
+        "type": "Trial Setting Conference",
+        "department": "Family Law Department",
+        "judge": "Hon. James Chen",
+        "result": "Scheduled"
+      }
+    ]
+  },
+  "25TR063691": {
+    "hearings": [
+      {
+        "dateTime": "2025-09-27T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 6",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 103,
+      "fees": 58,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "25CV473079": {
+    "hearings": [
+      {
+        "dateTime": "2025-09-18T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 8",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 4753,
+      "fees": 150,
+      "balance": 4903,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "25CV472518": {
+    "hearings": [
+      {
+        "dateTime": "2025-09-10T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 4",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 4855,
+      "fees": 150,
+      "balance": 5005,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "25TR056249": {
+    "hearings": [
+      {
+        "dateTime": "2025-08-30T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 6",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2025-09-29T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 18",
+        "judge": "Hon. Maria Garcia",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 110,
+      "fees": 156,
+      "balance": 266,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "25SC095688": {
+    "hearings": [
+      {
+        "dateTime": "2025-08-29T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 11",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 2360,
+      "fees": 75,
+      "balance": 2435,
+      "description": "Small claims judgment amount and filing fees."
+    }
+  },
+  "25PR200345": {
+    "hearings": [
+      {
+        "dateTime": "2025-08-06T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 11",
+        "judge": "Hon. Patricia Williams",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "25PR200344": {
+    "hearings": [
+      {
+        "dateTime": "2025-08-06T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 1",
+        "judge": "Hon. David Lee",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "25CP000328": {
+    "hearings": [
+      {
+        "dateTime": "2025-07-20T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 15",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV468237": {
+    "hearings": [
+      {
+        "dateTime": "2025-07-16T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 18",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV467837": {
+    "hearings": [
+      {
+        "dateTime": "2025-07-11T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 18",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2507857": {
+    "hearings": [
+      {
+        "dateTime": "2025-06-19T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 14",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25TR035697": {
+    "hearings": [
+      {
+        "dateTime": "2025-06-12T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 19",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 495,
+      "fees": 100,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "25CV465389": {
+    "hearings": [
+      {
+        "dateTime": "2025-06-06T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 13",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 9727,
+      "fees": 150,
+      "balance": 9877,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "25TR033942": {
+    "hearings": [
+      {
+        "dateTime": "2025-06-06T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 19",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2025-07-06T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 2",
+        "judge": "Hon. James Chen",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 451,
+      "fees": 177,
+      "balance": 628,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "25CV464854": {
+    "hearings": [
+      {
+        "dateTime": "2025-05-31T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 12",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25TR025931": {
+    "hearings": [
+      {
+        "dateTime": "2025-05-10T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 2",
+        "judge": "Hon. David Lee",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2025-06-09T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 19",
+        "judge": "Hon. Maria Garcia",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 400,
+      "fees": 122,
+      "balance": 522,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "25TR024010": {
+    "hearings": [
+      {
+        "dateTime": "2025-05-02T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 6",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 122,
+      "fees": 127,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "C2504287": {
+    "hearings": [
+      {
+        "dateTime": "2025-04-20T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 11",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2504000": {
+    "hearings": [
+      {
+        "dateTime": "2025-04-17T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 5",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2502897": {
+    "hearings": [
+      {
+        "dateTime": "2025-03-28T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 18",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV459812": {
+    "hearings": [
+      {
+        "dateTime": "2025-03-27T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 15",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV459553": {
+    "hearings": [
+      {
+        "dateTime": "2025-03-23T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 2",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25TR015125": {
+    "hearings": [
+      {
+        "dateTime": "2025-03-23T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 13",
+        "judge": "Hon. Patricia Williams",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 356,
+      "fees": 61,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "25CV459548": {
+    "hearings": [
+      {
+        "dateTime": "2025-03-23T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 15",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25TR005310": {
+    "hearings": [
+      {
+        "dateTime": "2025-02-15T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 17",
+        "judge": "Hon. Christopher Brown",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 274,
+      "fees": 149,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "25CV456752": {
+    "hearings": [
+      {
+        "dateTime": "2025-02-14T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 7",
+        "judge": "Hon. David Lee",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV456255": {
+    "hearings": [
+      {
+        "dateTime": "2025-02-09T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 19",
+        "judge": "Hon. Maria Garcia",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "25CV456202": {
+    "hearings": [
+      {
+        "dateTime": "2025-02-08T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 18",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "25CV456206": {
+    "hearings": [
+      {
+        "dateTime": "2025-02-08T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 14",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ]
+  },
+  "B2500035": {
+    "hearings": [
+      {
+        "dateTime": "2025-02-05T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 7",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR092634": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-23T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 13",
+        "judge": "Hon. David Lee",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 462,
+      "fees": 123,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "C2420113": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-03T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 6",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Bail Set"
+      },
+      {
+        "dateTime": "2025-02-03T04:00:00.000Z",
+        "type": "Preliminary Hearing",
+        "department": "Department 15",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 1868,
+      "fees": 129,
+      "balance": 1868,
+      "description": "Criminal fines, fees, and restitution. Assessment pending."
+    }
+  },
+  "24TR091309": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-18T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 9",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2025-02-17T04:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 12",
+        "judge": "Hon. David Lee",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 277,
+      "fees": 193,
+      "balance": 470,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24TR091325": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-18T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 18",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2025-02-17T04:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 7",
+        "judge": "Hon. Robert Johnson",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 363,
+      "fees": 163,
+      "balance": 526,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24CV454491": {
+    "hearings": [
+      {
+        "dateTime": "2025-03-18T03:00:00.000Z",
+        "type": "Case Management Conference",
+        "department": "Department 5",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Continued"
+      },
+      {
+        "dateTime": "2025-06-16T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 7",
+        "judge": "Hon. Patricia Williams",
+        "result": "Scheduled"
+      }
+    ]
+  },
+  "24CV454118": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-12T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 13",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 7594,
+      "fees": 150,
+      "balance": 7744,
+      "description": "Collection amount and court costs."
+    }
+  },
+  "24TR087619": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-04T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 16",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 236,
+      "fees": 68,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24FL003946": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-02T04:00:00.000Z",
+        "type": "Case Management Conference",
+        "department": "Family Law Department",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Financial Disclosures Ordered"
+      }
+    ]
+  },
+  "24CV453046": {
+    "hearings": [
+      {
+        "dateTime": "2025-01-01T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 11",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CP000679": {
+    "hearings": [
+      {
+        "dateTime": "2024-12-22T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 10",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV452393": {
+    "hearings": [
+      {
+        "dateTime": "2024-12-21T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 20",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV452317": {
+    "hearings": [
+      {
+        "dateTime": "2024-12-20T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 2",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV452183": {
+    "hearings": [
+      {
+        "dateTime": "2024-12-19T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 8",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2418031": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-27T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 2",
+        "judge": "Hon. David Lee",
+        "result": "Bail Set"
+      },
+      {
+        "dateTime": "2024-12-28T04:00:00.000Z",
+        "type": "Preliminary Hearing",
+        "department": "Department 1",
+        "judge": "Hon. David Lee",
+        "result": "Held to Answer"
+      },
+      {
+        "dateTime": "2025-02-11T04:00:00.000Z",
+        "type": "Sentencing",
+        "department": "Department 2",
+        "judge": "Hon. Maria Garcia",
+        "result": "Sentenced - Terms Imposed"
+      }
+    ],
+    "financials": {
+      "fines": 1610,
+      "fees": 555,
+      "balance": 1127,
+      "description": "Criminal fines, fees, and restitution. Payment plan active."
+    }
+  },
+  "24CV451225": {
+    "hearings": [
+      {
+        "dateTime": "2024-12-07T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 19",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV451187": {
+    "hearings": [
+      {
+        "dateTime": "2024-12-07T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 2",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2416861": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-22T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 10",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR073352": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-22T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 14",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 232,
+      "fees": 203,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24CV449938": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-20T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 20",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV449948": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-20T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 15",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR071137": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-15T04:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 4",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2024-12-15T04:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 19",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 244,
+      "fees": 182,
+      "balance": 426,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24CV449591": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-15T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 16",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV449601": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-15T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 8",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV449561": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-14T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 1",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV449131": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-07T04:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 5",
+        "judge": "Hon. Christopher Brown",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR067902": {
+    "hearings": [
+      {
+        "dateTime": "2024-11-02T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 11",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2024-12-02T04:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 8",
+        "judge": "Hon. Patricia Williams",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 164,
+      "fees": 80,
+      "balance": 244,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24CV448534": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-31T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 19",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR063573": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-13T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 12",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 421,
+      "fees": 212,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "C2414730": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-13T03:00:00.000Z",
+        "type": "Case Management Conference",
+        "department": "Family Law Department",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Financial Disclosures Ordered"
+      },
+      {
+        "dateTime": "2025-01-11T04:00:00.000Z",
+        "type": "Trial Setting Conference",
+        "department": "Family Law Department",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Scheduled"
+      }
+    ]
+  },
+  "24CV447000": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-11T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 13",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR061281": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-05T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 12",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "24CV446765": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-04T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 13",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR060797": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-03T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 17",
+        "judge": "Hon. Maria Garcia",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2024-11-02T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 20",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 318,
+      "fees": 90,
+      "balance": 408,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24TR060806": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-03T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 11",
+        "judge": "Hon. Robert Johnson",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 344,
+      "fees": 163,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24CV446531": {
+    "hearings": [
+      {
+        "dateTime": "2024-10-03T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 20",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR060440": {
+    "hearings": [
+      {
+        "dateTime": "2024-09-29T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 14",
+        "judge": "Hon. Christopher Brown",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2024-10-29T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 10",
+        "judge": "Hon. Christopher Brown",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 419,
+      "fees": 159,
+      "balance": 578,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24CV445330": {
+    "hearings": [
+      {
+        "dateTime": "2024-09-15T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 18",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2412690": {
+    "hearings": [
+      {
+        "dateTime": "2024-09-05T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 10",
+        "judge": "Hon. Maria Garcia",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "24CV444363": {
+    "hearings": [
+      {
+        "dateTime": "2024-08-18T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 3",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV443288": {
+    "hearings": [
+      {
+        "dateTime": "2024-08-15T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 17",
+        "judge": "Hon. Christopher Brown",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR051675": {
+    "hearings": [
+      {
+        "dateTime": "2024-08-15T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 18",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 380,
+      "fees": 104,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24TR049317": {
+    "hearings": [
+      {
+        "dateTime": "2024-07-28T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 6",
+        "judge": "Hon. Maria Garcia",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 440,
+      "fees": 57,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24TR047846": {
+    "hearings": [
+      {
+        "dateTime": "2024-07-24T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 19",
+        "judge": "Hon. Patricia Williams",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 232,
+      "fees": 114,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24CV441517": {
+    "hearings": [
+      {
+        "dateTime": "2024-07-18T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 4",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "24SC092440": {
+    "hearings": [
+      {
+        "dateTime": "2024-07-14T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 4",
+        "judge": "Hon. Robert Johnson",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 2064,
+      "fees": 75,
+      "balance": 2139,
+      "description": "Small claims judgment amount and filing fees."
+    }
+  },
+  "24CV441162": {
+    "hearings": [
+      {
+        "dateTime": "2024-07-13T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 10",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV440833": {
+    "hearings": [
+      {
+        "dateTime": "2024-07-10T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 17",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR034116": {
+    "hearings": [
+      {
+        "dateTime": "2024-06-14T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 16",
+        "judge": "Hon. James Chen",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "24CV438118": {
+    "hearings": [
+      {
+        "dateTime": "2024-06-05T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 19",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV438296": {
+    "hearings": [
+      {
+        "dateTime": "2024-06-05T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 17",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR029458": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-25T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 10",
+        "judge": "Hon. David Lee",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 102,
+      "fees": 211,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24TR027356": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-18T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 13",
+        "judge": "Hon. Patricia Williams",
+        "result": "Fine Paid"
+      }
+    ],
+    "financials": {
+      "fines": 247,
+      "fees": 123,
+      "balance": 0,
+      "description": "Traffic violation fines and court fees. Paid in full."
+    }
+  },
+  "24CV436147": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-17T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 12",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24CV435615": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-15T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 1",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2405667": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-15T03:00:00.000Z",
+        "type": "Case Management Conference",
+        "department": "Family Law Department",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Financial Disclosures Ordered"
+      }
+    ]
+  },
+  "C2405640": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-15T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 2",
+        "judge": "Hon. Christopher Brown",
+        "result": "Pending"
+      }
+    ]
+  },
+  "B2400957": {
+    "hearings": [
+      {
+        "dateTime": "2024-04-26T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 8",
+        "judge": "Hon. James Chen",
+        "result": "Bail Set"
+      },
+      {
+        "dateTime": "2024-05-27T03:00:00.000Z",
+        "type": "Preliminary Hearing",
+        "department": "Department 1",
+        "judge": "Hon. Jennifer Taylor",
+        "result": "Held to Answer"
+      },
+      {
+        "dateTime": "2024-07-11T03:00:00.000Z",
+        "type": "Sentencing",
+        "department": "Department 19",
+        "judge": "Hon. Sarah Martinez",
+        "result": "Sentenced - Terms Imposed"
+      }
+    ],
+    "financials": {
+      "fines": 4389,
+      "fees": 421,
+      "balance": 3073,
+      "description": "Criminal fines, fees, and restitution. Payment plan active."
+    }
+  },
+  "24CV434666": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-08T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 19",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      }
+    ]
+  },
+  "24TR024243": {
+    "hearings": [
+      {
+        "dateTime": "2024-05-08T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 16",
+        "judge": "Hon. James Chen",
+        "result": "Pending"
+      },
+      {
+        "dateTime": "2024-06-07T03:00:00.000Z",
+        "type": "Trial",
+        "department": "Department 12",
+        "judge": "Hon. Christopher Brown",
+        "result": "Scheduled"
+      }
+    ],
+    "financials": {
+      "fines": 273,
+      "fees": 184,
+      "balance": 457,
+      "description": "Traffic violation fines and court fees. Payment due."
+    }
+  },
+  "24FL001033": {
+    "hearings": [
+      {
+        "dateTime": "2024-04-18T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 7",
+        "judge": "Hon. Patricia Williams",
+        "result": "Pending"
+      }
+    ]
+  },
+  "C2403915": {
+    "hearings": [
+      {
+        "dateTime": "2024-03-28T03:00:00.000Z",
+        "type": "Arraignment",
+        "department": "Department 16",
+        "judge": "Hon. Lisa Anderson",
+        "result": "Bail Set"
+      },
+      {
+        "dateTime": "2024-04-28T03:00:00.000Z",
+        "type": "Preliminary Hearing",
+        "department": "Department 1",
+        "judge": "Hon. Christopher Brown",
+        "result": "Pending"
+      }
+    ],
+    "financials": {
+      "fines": 4168,
+      "fees": 176,
+      "balance": 4168,
+      "description": "Criminal fines, fees, and restitution. Assessment pending."
+    }
+  },
+  "24CV432076": {
+    "hearings": [
+      {
+        "dateTime": "2024-03-29T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 3",
+        "judge": "Hon. Patricia Williams",
+        "result": "Concluded"
+      }
+    ]
+  },
+  "24CV430800": {
+    "hearings": [
+      {
+        "dateTime": "2024-03-14T03:00:00.000Z",
+        "type": "Hearing",
+        "department": "Department 16",
+        "judge": "Hon. Michael Rodriguez",
+        "result": "Concluded"
+      }
+    ]
+  }
+}
