@@ -1,14 +1,14 @@
 {
   "name": "public records api mock",
   "version": "1.0.0",
-  "description": "",
+  "description": "A small Express + TypeScript API that simulates a public-records court search. It can return mock results for safe, predictable testing, or switch to a live HTML fetcher and Cheerio parser when allowed. Designed with simple structure, clear fallbacks, and ethical access controls.",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Edgar Rojas",
   "license": "ISC",
   "dependencies": {
     "class-transformer": "^0.5.1",
