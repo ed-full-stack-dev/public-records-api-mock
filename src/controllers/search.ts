@@ -7,6 +7,7 @@ import { transformToDTO } from "../utils/transformResponse";
 import SearchRequestDTO from "../dto/search_request.dto";
 import { MODE } from '../config/env';
 import { createLogger } from "../middleware/requestLogger";
+import { searchLimiter } from "../middleware/security.middleware";
 
 class SearchController implements Controller {
   public path = "/api";
@@ -21,6 +22,7 @@ class SearchController implements Controller {
   private initializeRoutes(): void {
     this.router.post(
       "/search", 
+      searchLimiter,
       validationMiddleware.validate(SearchRequestDTO),
       this.search
     );
