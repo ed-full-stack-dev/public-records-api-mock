@@ -2,12 +2,12 @@ import helmet from 'helmet';
 import { rateLimit } from 'express-rate-limit';
 import { Request, Response, NextFunction } from 'express';
 import { createLogger } from './requestLogger';
+import { RATE_LIMIT_WINDOW_MS, RATE_LIMIT_MAX_REQUESTS, SEARCH_RATE_LIMIT_MAX_REQUESTS } from '../config/env';
 
 const logger = createLogger('SecurityMiddleware');
 
 /**
  * Security Middleware Configuration
- * Some of this configurations could be .env variables wip
  */
 
 // 1. Helmet - Secure HTTP Headers
@@ -49,8 +49,8 @@ export const helmetConfig = helmet({
 
 // 2. Rate Limiting - Prevent API Abuse
 export const apiLimiter = rateLimit({
-  windowMs: 15 * 60 * 1000, // 15 minutes
-  limit: 100, // Limit each IP to 100 requests per windowMs
+  windowMs: RATE_LIMIT_WINDOW_MS,
+  limit: RATE_LIMIT_MAX_REQUESTS,
   message: {
     status: 429,
     message: 'Too many requests from this IP, please try again later.',
@@ -75,8 +75,8 @@ export const apiLimiter = rateLimit({
 
 // Stricter rate limit for search endpoint
 export const searchLimiter = rateLimit({
-  windowMs: 15 * 60 * 1000, // 15 minutes
-  limit: 50, // Limit search to 50 requests per 15 minutes
+  windowMs: RATE_LIMIT_WINDOW_MS,
+  limit: SEARCH_RATE_LIMIT_MAX_REQUESTS,
   message: {
     status: 429,
     message: 'Too many search requests, please try again later.',
@@ -96,18 +96,20 @@ export const searchLimiter = rateLimit({
 });
 
 // 3. Request Size Limiting (Built-in with express.json)
-// This is configured in app.ts with express.json({ limit: '10mb' })
 export const requestSizeLimiter = (req: Request, res: Response, next: NextFunction) => {
-  const maxSize = 10 * 1024 * 1024; // 10MB
+  const { REQUEST_SIZE_LIMIT } = require('../config/env');
+  const maxSizeBytes = REQUEST_SIZE_LIMIT.toLowerCase().endsWith('mb') 
+    ? parseInt(REQUEST_SIZE_LIMIT) * 1024 * 1024
+    : parseInt(REQUEST_SIZE_LIMIT);
   
   if (req.headers['content-length']) {
     const contentLength = parseInt(req.headers['content-length'], 10);
-    if (contentLength > maxSize) {
+    if (contentLength > maxSizeBytes) {
       logger.warn(`Request too large (${contentLength} bytes) from IP: ${req.ip}`);
       return res.status(413).json({
         status: 413,
         message: 'Request entity too large',
-        maxSize: '10MB'
+        maxSize: REQUEST_SIZE_LIMIT
       });
     }
   }

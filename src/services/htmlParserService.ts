@@ -2,9 +2,14 @@ import * as cheerio from 'cheerio';
 import * as fs from 'fs';
 import * as path from 'path';
 import { CourtCase, Party, Hearing, Financial, SourceMetadata } from '../types/search';
+import { COURT_LOCATION } from '../config/env';
 
 class HtmlParserService {
   private mockCaseDetailsCache: Map<string, Record<string, { hearings: Hearing[], financials?: Financial }>> = new Map();
+
+  private getCourtLocation(): string {
+    return COURT_LOCATION;
+  }
 
   /**
    * Load mock case details from fixtures
@@ -86,7 +91,7 @@ class HtmlParserService {
           caseType,
           filingDate,
           status,
-          courtLocation: 'Santa Clara County Superior Court',
+          courtLocation: this.getCourtLocation(),
           parties,
           hearings: caseDetails.hearings || [],
           financials: caseDetails.financials,

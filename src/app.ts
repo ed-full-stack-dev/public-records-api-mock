@@ -1,5 +1,5 @@
 import express from "express";
-import { ALLOWED_ORIGINS } from "./config/env";
+import { ALLOWED_ORIGINS, REQUEST_SIZE_LIMIT } from "./config/env";
 import cors from "cors";
 import Controller from "./types/controller";
 import httpLogger, { createLogger } from "./middleware/requestLogger";
@@ -78,8 +78,8 @@ class App {
     this.app.use(httpLogger);
     
     // Body parsing with size limits
-    this.app.use(express.json({ limit: '10mb' }));
-    this.app.use(express.urlencoded({ extended: true, limit: '10mb' }));
+    this.app.use(express.json({ limit: REQUEST_SIZE_LIMIT }));
+    this.app.use(express.urlencoded({ extended: true, limit: REQUEST_SIZE_LIMIT }));
     
     // Data sanitization (after body parsing, before validation)
     this.app.use(noSqlInjectionProtection);
@@ -114,7 +114,7 @@ class App {
   
   public listen(): void {
     this.app.listen(this.port, () => {
-      this.logger.info(`🚀 API listening on http://localhost:${this.port}`);
+      this.logger.info(`🚀 API listening on port ${this.port}`);
       this.logger.info('🛡️  Security: Helmet, Rate Limiting, Input Sanitization, HPP Protection');
     });
   }
