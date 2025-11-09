@@ -56,6 +56,12 @@ Configure the application using environment variables:
 | `MODE` | Operation mode (`mock` or `live`) | `mock` |
 | `LOG_LEVEL` | Logging level (`error`, `warn`, `info`, `http`, `debug`) | `info` |
 | `ALLOWED_ORIGINS` | Comma-separated CORS origins | Empty |
+| `PORTAL_URL` | Court portal URL (for live mode) | `https://portal.scscourt.org` |
+| `COURT_LOCATION` | Court location name | `Santa Clara County Superior Court` |
+| `REQUEST_SIZE_LIMIT` | Maximum request body size | `10mb` |
+| `RATE_LIMIT_WINDOW_MS` | Rate limit time window in milliseconds | `900000` (15 minutes) |
+| `RATE_LIMIT_MAX_REQUESTS` | Maximum requests per window for general API | `100` |
+| `SEARCH_RATE_LIMIT_MAX_REQUESTS` | Maximum requests per window for search endpoint | `50` |
 
 ### Setting Environment Variables
 
@@ -63,10 +69,29 @@ Configure the application using environment variables:
 Create a `.env` file in the project root:
 
 ```bash
+# Server Configuration
 PORT=4000
+
+# Application Mode
 MODE=mock
+
+# Logging
 LOG_LEVEL=info
+
+# CORS Configuration
 ALLOWED_ORIGINS=http://localhost:3000
+
+# Court Portal Configuration (optional)
+PORTAL_URL=https://portal.scscourt.org
+COURT_LOCATION=Santa Clara County Superior Court
+
+# Request Configuration (optional)
+REQUEST_SIZE_LIMIT=10mb
+
+# Rate Limiting Configuration (optional)
+RATE_LIMIT_WINDOW_MS=900000
+RATE_LIMIT_MAX_REQUESTS=100
+SEARCH_RATE_LIMIT_MAX_REQUESTS=50
 ```
 
 Then run:
