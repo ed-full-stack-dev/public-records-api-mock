@@ -57,12 +57,25 @@ class HtmlParserService {
         const parties = this.parseParties(caseStyle);
         
         // Create source metadata
+        // Extract fixture filename from sourceUrl for htmlSnapshot reference
+        let htmlSnapshot: string | undefined;
+        if (sourceUrl.startsWith('mock://')) {
+          // Extract the fixture filename from the source URL
+          const fixtureMatch = sourceUrl.match(/search_([^.]+)\.html/);
+          if (fixtureMatch) {
+            const fixtureName = fixtureMatch[1];
+            htmlSnapshot = `fixtures/search_${fixtureName}.html`;
+          } else {
+            htmlSnapshot = 'fixtures/';
+          }
+        }
+        
         const source: SourceMetadata = {
           url: sourceUrl === 'mock' 
             ? `mock://fixture/${caseNumber}` 
             : `${sourceUrl}/case/${caseNumber}`,
           scrapedAt,
-          htmlSnapshot: sourceUrl === 'mock' ? 'Available in fixtures' : undefined
+          htmlSnapshot
         };
         
         // Get mock details for this case (if available)
