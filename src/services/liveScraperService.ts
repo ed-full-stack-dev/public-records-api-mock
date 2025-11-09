@@ -1,5 +1,6 @@
 import { CourtCase } from '../types/search';
 import { createLogger } from '../middleware/requestLogger';
+import { PORTAL_URL } from '../config/env';
 
 /**
  * Live Scraper Service
@@ -17,8 +18,9 @@ import { createLogger } from '../middleware/requestLogger';
  */
 class LiveScraperService {
   private logger = createLogger('LiveScraperService');
-  // @ts-ignore - Reserved for future use
-  private readonly PORTAL_URL = 'https://portal.scscourt.org';
+  // Reserved for future implementation
+  // @ts-expect-error - Reserved for future use
+  private readonly _PORTAL_URL = PORTAL_URL;
 
   /**
    * Search for court cases by party name (live mode)
@@ -72,8 +74,9 @@ class LiveScraperService {
    * return this.htmlParser.parseSearchResults(response.data, this.PORTAL_URL);
    * ```
    */
-  // @ts-ignore - Reserved for future implementation
-  private async fetchFromPortal(
+  // Reserved for future implementation
+  // @ts-expect-error - Reserved for future use
+  private async _fetchFromPortal(
     _firstName: string,
     _lastName: string
   ): Promise<string> {
