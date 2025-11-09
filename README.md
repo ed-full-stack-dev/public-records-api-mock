@@ -191,8 +191,9 @@ curl -X POST http://localhost:4000/api/search \
         "description": "Traffic violation fines and court fees. Payment due."
       },
       "source": {
-        "url": "mock://fixtures/search_john_smith.html",
-        "scrapedAt": "2025-01-20T10:30:00.000Z"
+        "url": "mock://fixture/25TR080266",
+        "scrapedAt": "2025-01-20T10:30:00.000Z",
+        "htmlSnapshot": "fixtures/search_john_smith.html"
       }
     }
   ],
