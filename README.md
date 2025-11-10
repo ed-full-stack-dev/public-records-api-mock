@@ -134,8 +134,9 @@ Returns when no cases match the search criteria.
 **Error (400):**
 Returns for invalid input (missing fields, validation errors, etc.).
 
-#### Example Request
+#### Example Requests
 
+**Search for John Smith:**
 ```bash
 curl -X POST http://localhost:4000/api/search \
   -H "Content-Type: application/json" \
@@ -145,7 +146,22 @@ curl -X POST http://localhost:4000/api/search \
   }'
 ```
 
-#### Example Response (200 OK)
+**Search for Jose Garcia:**
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{
+    "firstName": "Jose",
+    "lastName": "Garcia"
+  }'
+```
+
+**Health Check:**
+```bash
+curl http://localhost:4000/api/health
+```
+
+#### Example Response (200 OK) - John Smith
 
 ```json
 {
@@ -157,15 +173,20 @@ curl -X POST http://localhost:4000/api/search \
   "results": [
     {
       "caseNumber": "25TR080266",
-      "caseType": "Traffic",
-      "filingDate": "2025-01-15",
-      "status": "Active",
+      "caseType": "Adult Traffic",
+      "filingDate": "11/5/2025",
+      "status": "Open",
       "courtLocation": "Santa Clara County Superior Court",
       "parties": [
         {
-          "name": "John Smith",
+          "name": "THE PEOPLE OF THE STATE OF CALIFORNIA",
+          "role": "Plaintiff",
+          "details": "Extracted from case style"
+        },
+        {
+          "name": "Smith, John Queally",
           "role": "Defendant",
-          "details": "DOB: 1980-01-15"
+          "details": "Extracted from case style"
         }
       ],
       "hearings": [
@@ -191,18 +212,30 @@ curl -X POST http://localhost:4000/api/search \
         "description": "Traffic violation fines and court fees. Payment due."
       },
       "source": {
-        "url": "mock://fixture/25TR080266",
-        "scrapedAt": "2025-01-20T10:30:00.000Z",
+        "url": "mock://fixtures/search_john_smith.html/case/25TR080266",
+        "scrapedAt": "2025-11-09T21:53:08.170Z",
         "htmlSnapshot": "fixtures/search_john_smith.html"
       }
     }
   ],
-  "timestamp": "2025-01-20T10:30:00.000Z"
+  "timestamp": "2025-11-09T21:53:08.170Z"
 }
 ```
 
+**Note:** The response includes 100 cases for John Smith. Only the first case is shown above.
+
 #### Example Response (404 Not Found)
 
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{
+    "firstName": "Nonexistent",
+    "lastName": "Person"
+  }'
+```
+
+**Response:**
 ```json
 {
   "query": {
@@ -211,8 +244,34 @@ curl -X POST http://localhost:4000/api/search \
   },
   "mode": "mock",
   "results": [],
-  "timestamp": "2025-01-20T10:30:00.000Z",
+  "timestamp": "2025-11-09T21:59:26.696Z",
   "message": "No cases found matching the search criteria"
+}
+```
+
+#### Example Response (400 Bad Request) - Validation Error
+
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{
+    "firstName": "John"
+  }'
+```
+
+**Response:**
+```json
+{
+  "error": "Validation failed",
+  "details": [
+    {
+      "property": "lastName",
+      "constraints": {
+        "isLength": "lastName must be longer than or equal to 2 characters",
+        "isString": "lastName must be a string"
+      }
+    }
+  ]
 }
 ```
 
@@ -220,16 +279,17 @@ curl -X POST http://localhost:4000/api/search \
 
 Simple health check endpoint.
 
+**Request:**
 ```bash
 curl http://localhost:4000/api/health
 ```
 
-**Response:**
+**Response (200 OK):**
 ```json
 {
   "ok": true,
   "service": "server",
-  "ts": "2025-01-20T10:30:00.000Z"
+  "ts": "2025-11-09T21:59:17.473Z"
 }
 ```
 
@@ -455,6 +515,53 @@ The API includes multiple layers of security:
 - **Content-Type Validation**: Ensures only JSON is accepted
 - **HTTP Parameter Pollution Protection**: Prevents parameter pollution attacks
 
+### Testing Security Features
+
+You can test the security features using the following curl commands:
+
+**1. Test Security Headers:**
+```bash
+curl -sI http://localhost:4000/api/health | grep -i "x-frame-options\|x-content-type\|strict-transport"
+```
+
+**2. Test Valid Request:**
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{"firstName":"John","lastName":"Smith"}'
+```
+
+**3. Test XSS Protection:**
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{"firstName":"<script>alert(1)</script>","lastName":"Smith"}'
+```
+Expected: XSS content should be sanitized in the response.
+
+**4. Test Content-Type Validation:**
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: text/plain" \
+  -d '{"firstName":"John","lastName":"Smith"}'
+```
+Expected: Should return `415 Unsupported Media Type` error.
+
+**5. Test NoSQL Injection Protection:**
+```bash
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{"firstName":{"$gt":""},"lastName":"Smith"}'
+```
+Expected: Should return `400 Bad Request` error.
+
+**6. Test Rate Limiting:**
+```bash
+# Make multiple rapid requests (100+ to trigger rate limit)
+for i in {1..10}; do curl -s http://localhost:4000/api/health > /dev/null; done
+```
+Expected: After exceeding the rate limit (100 requests per 15 minutes), subsequent requests should return `429 Too Many Requests`.
+
 ## Testing
 
 The project includes comprehensive test coverage:
@@ -542,6 +649,27 @@ The service can be deployed to any Node.js hosting platform:
 - DigitalOcean
 - Railway
 - Render
+
+## API Examples
+
+For comprehensive API examples with cURL commands and sample JSON responses, see [API_EXAMPLES.md](./API_EXAMPLES.md).
+
+### Quick Test Commands
+
+```bash
+# Health check
+curl http://localhost:4000/api/health
+
+# Search for John Smith
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{"firstName":"John","lastName":"Smith"}'
+
+# Search for Jose Garcia
+curl -X POST http://localhost:4000/api/search \
+  -H "Content-Type: application/json" \
+  -d '{"firstName":"Jose","lastName":"Garcia"}'
+```
 
 ## License
 
